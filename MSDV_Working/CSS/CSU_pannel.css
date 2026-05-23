@@ -1,0 +1,362 @@
+  :root {
+            --blue: #0000cc;
+            --blue-dark: #00009a;
+            --blue-light: #e6e6ff;
+            --blue-mid: #c0c0f0;
+            --red: #cc0000;
+            --red-dark: #9a0000;
+            --red-light: #fff0f0;
+            --red-mid: #f0b0b0;
+            --gray: #f4f5f8;
+            --border: #e2e4ed;
+            --text: #1a1d2e;
+            --muted: #8890a8;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: var(--gray);
+            min-height: 100vh;
+            font-family: 'DM Sans', sans-serif;
+            padding: 40px 0 60px;
+        }
+
+        .page-wrap {
+            max-width: 560px;
+            margin: 0 auto;
+            padding: 0 18px;
+        }
+
+        /* ── TOP BANNER ── */
+        .top-banner {
+            background: var(--blue);
+            border-radius: 18px 18px 0 0;
+            padding: 32px 30px 28px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .top-banner::before {
+            content: '';
+            position: absolute;
+            top: -30px; right: -30px;
+            width: 160px; height: 160px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.06);
+        }
+
+        .top-banner::after {
+            content: '';
+            position: absolute;
+            bottom: -50px; left: 60px;
+            width: 220px; height: 220px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.04);
+        }
+
+        .banner-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255,255,255,0.12);
+            color: rgba(255,255,255,0.85);
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 5px 12px;
+            border-radius: 99px;
+            margin-bottom: 14px;
+        }
+
+        .banner-title {
+            font-family: 'DM Serif Display', serif;
+            font-size: 30px;
+            color: #fff;
+            line-height: 1.15;
+            margin-bottom: 8px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .banner-sub {
+            font-size: 13px;
+            color: rgba(255,255,255,0.6);
+            position: relative;
+            z-index: 1;
+        }
+
+        .banner-accent {
+            position: absolute;
+            top: 0; right: 0;
+            width: 6px;
+            height: 100%;
+            background: var(--red);
+            border-radius: 0 18px 0 0;
+        }
+
+        /* ── FORM CARD ── */
+        .form-card {
+            background: #fff;
+            border-radius: 0 0 18px 18px;
+            border: 1px solid var(--border);
+            border-top: none;
+            padding: 0 0 30px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+        }
+
+        /* ── SECTION BLOCK ── */
+        .section-block {
+            padding: 26px 30px 0;
+        }
+
+        .section-block + .section-block {
+            border-top: 1px solid var(--border);
+            margin-top: 26px;
+        }
+
+        .section-head {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .section-icon {
+            width: 34px; height: 34px;
+            border-radius: 9px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .section-icon.blue { background: var(--blue-light); color: var(--blue); }
+        .section-icon.red  { background: var(--red-light);  color: var(--red);  }
+
+        .section-name {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--text);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        /* ── FIELD GRID ── */
+        .field-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .field-row.full { grid-template-columns: 1fr; }
+
+        .field-group { margin-bottom: 14px; }
+
+        .field-group label {
+            display: block;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-bottom: 6px;
+        }
+
+        .field-group input[type="text"],
+        .field-group select,
+        .field-group textarea {
+            width: 100%;
+            padding: 10px 13px;
+            border: 1.5px solid var(--border);
+            border-radius: 9px;
+            font-size: 13px;
+            font-family: 'DM Sans', sans-serif;
+            color: var(--text);
+            background: var(--gray);
+            appearance: none;
+            transition: border-color 0.2s, background 0.2s;
+        }
+
+        .field-group input[type="text"]:focus,
+        .field-group select:focus,
+        .field-group textarea:focus {
+            outline: none;
+            border-color: var(--blue);
+            background: #fff;
+        }
+
+        .field-group select {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%230000cc' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 11px center;
+            background-size: 14px;
+            background-color: var(--gray);
+            padding-right: 34px;
+            cursor: pointer;
+        }
+
+        .field-group textarea { resize: none; }
+
+        .req { color: var(--red); }
+
+        /* ── CHECKBOXES ── */
+        .check-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+
+        .check-item {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            padding: 10px 12px;
+            background: var(--gray);
+            border: 1.5px solid var(--border);
+            border-radius: 9px;
+            cursor: pointer;
+        }
+
+        .check-item input[type="checkbox"] {
+            width: 15px; height: 15px;
+            accent-color: var(--blue);
+            flex-shrink: 0;
+            cursor: pointer;
+        }
+
+        .check-item label {
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--text);
+            text-transform: none;
+            letter-spacing: normal;
+            margin: 0;
+            cursor: pointer;
+        }
+
+        .check-item.full-width {
+            grid-column: span 2;
+        }
+
+        /* ── SIGNATURE ── */
+        .sig-box {
+            border: 1.5px solid var(--border);
+            border-radius: 9px;
+            overflow: hidden;
+            background: var(--gray);
+        }
+
+        .sig-area {
+            height: 140px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            color: var(--muted);
+        }
+
+        .sig-area i { font-size: 28px; opacity: 0.3; }
+        .sig-area span { font-size: 12px; }
+
+        .sig-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 12px;
+            background: #f0f1f6;
+            border-top: 1px solid var(--border);
+        }
+
+        .sig-hint {
+            font-size: 11px;
+            color: var(--muted);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .sig-clear {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 4px 11px;
+            border: 1.5px solid var(--red);
+            border-radius: 6px;
+            background: #fff;
+            color: var(--red);
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        /* ── SUBMIT AREA ── */
+        .submit-area {
+            padding: 26px 30px 0;
+            border-top: 1px solid var(--border);
+            margin-top: 26px;
+        }
+
+        .note-text {
+            font-size: 11px;
+            color: var(--muted);
+            margin-bottom: 16px;
+            line-height: 1.6;
+            padding: 10px 13px;
+            background: var(--red-light);
+            border-left: 3px solid var(--red);
+            border-radius: 0 8px 8px 0;
+            color: #7a1010;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 13px 20px;
+            background: var(--blue);
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.07em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            cursor: pointer;
+        }
+
+        .btn-submit:hover { background: var(--blue-dark); }
+
+        /* ── STEP PILLS ── */
+        .step-pills {
+            display: flex;
+            gap: 6px;
+            padding: 18px 30px 0;
+        }
+
+        .step-pill {
+            height: 4px;
+            border-radius: 99px;
+            flex: 1;
+            background: var(--border);
+        }
+
+        .step-pill.done { background: var(--blue); }
+        .step-pill.active { background: var(--red); }
+
+        @media (max-width: 480px) {
+            body { padding: 20px 0 50px; }
+            .top-banner { padding: 24px 20px 22px; border-radius: 14px 14px 0 0; }
+            .banner-title { font-size: 24px; }
+            .section-block { padding: 20px 18px 0; }
+            .submit-area { padding: 20px 18px 0; }
+            .field-row { grid-template-columns: 1fr; }
+            .check-grid { grid-template-columns: 1fr; }
+            .check-item.full-width { grid-column: span 1; }
+            .step-pills { padding: 14px 18px 0; }
+        }

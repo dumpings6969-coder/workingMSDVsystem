@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jassu Users</title>
+    <link rel="stylesheet" href="../CSS/admin_dashboard.css">
+
+</head>
+<body>
+
+<div class="sidebar">
+    <div class="adm_logo">
+        <img src="../images/mccLogo.png" alt="">
+        <div class="logotext">
+            <h2>Admin Panel</h2>
+            <p>MCC Student Violation System</p>
+        </div>
+    </div>
+    <div class="sidebar_content">
+        <ul>
+            <h3>Overview</h3>
+                <li><a href="admin_dashboard.html"><i class="fas fa-chart-line"></i><span>Dashboard</span></a></li>
+            <h3>Students</h3>
+                <li><a href="student_records.html"><i class="fas fa-user-graduate"></i><span>Student Records</span></a></li>
+                <li><a href="violation_history.html"><i class="fas fa-history"></i><span>Violation History</span></a></li>
+            <h3>Discipline</h3>
+                <li><a href="disciplinary_action.html"><i class="fas fa-gavel"></i><span>Disciplinary Actions</span></a></li>
+                <li><a href="risk_level.html"><i class="fas fa-exclamation-triangle"></i><span>Risk Level Indicator</span></a></li>
+            <h3>Backup</h3>
+                <li><a href="data_backup.html"><i class="fas fa-cloud-download-alt"></i><span>Data Backup</span></a></li>
+            <h3>System</h3>
+                <li><a href="jassu_users.html" class="active"><i class="fas fa-user"></i><span>User Management</span></a></li>
+                <li><a href="../index.html"><i class="fas fa-sign-out-alt"></i><span>Log Out</span></a></li>
+        </ul>
+    </div>
+</div>
+
+<div class="main-content">
+    <nav class="navbar">
+        <h1>User Management</h1>
+    </nav>
+
+    <div class="content">
+        <div class="ju-wrap">
+
+            <p class="ju-section-label">Manage Accounts</p>
+
+            <!-- STAT CARDS -->
+            <div class="ju-stat-grid">
+                <div class="ju-stat-card">
+                    <div class="ju-stat-icon blue"><i class="fas fa-users"></i></div>
+                    <div>
+                        <div class="ju-stat-val">4</div>
+                        <div class="ju-stat-lbl">Total Users</div>
+                    </div>
+                </div>
+                <div class="ju-stat-card">
+                    <div class="ju-stat-icon red"><i class="fas fa-user-check"></i></div>
+                    <div>
+                        <div class="ju-stat-val">2</div>
+                        <div class="ju-stat-lbl">CSU Users</div>
+                    </div>
+                </div>
+                <div class="ju-stat-card">
+                    <div class="ju-stat-icon red2"><i class="fas fa-circle-check"></i></div>
+                    <div>
+                        <div class="ju-stat-val">4</div>
+                        <div class="ju-stat-lbl">Active Accounts</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TABLE PANEL -->
+            <div class="ju-panel">
+                <div class="ju-panel-header">
+                    <div>
+                        <div class="ju-panel-title">CSU User Accounts</div>
+                        <div class="ju-panel-sub"></div>
+                    </div>
+                    <div class="ju-toolbar">
+                        <div class="ju-search-box">
+                            <i class="fas fa-search" style="font-size:11px"></i>
+                            <span>Search name or username…</span>
+                        </div>
+                        <div class="ju-select-box">All Roles</div>
+                        <button class="ju-btn ju-btn-primary">
+                            <i class="fas fa-plus"></i> Add User
+                        </button>
+                    </div>
+                </div>
+
+                <div class="ju-table-wrap">
+                    <table class="ju-table">
+                        <thead>
+                            <tr>
+                                <th>Full Name</th>
+                                <th>Username</th>
+                                <th>Email</th>
+                                <th>Role</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="ju-name-cell">Admin User</td>
+                                <td class="ju-mono">admin</td>
+                                <td class="ju-email">admin@mcc.edu.ph</td>
+                                <td><span class="ju-badge ju-badge-admin">Admin</span></td>
+                                <td><div class="ju-actions">
+                                    <button class="ju-btn ju-btn-ghost ju-btn-sm ju-btn-icon" title="Edit"><i class="fas fa-pen"></i></button>
+                                    <button class="ju-btn ju-btn-ghost ju-btn-sm ju-btn-icon" title="Change Password"><i class="fas fa-key"></i></button>
+                                    <button class="ju-btn ju-btn-danger ju-btn-sm ju-btn-icon" title="Delete"><i class="fas fa-trash-alt"></i></button>
+                                </div></td>
+                            </tr>
+                            <tr>
+                                <td class="ju-name-cell">Maria Santos</td>
+                                <td class="ju-mono">msantos</td>
+                                <td class="ju-email">msantos@mcc.edu.ph</td>
+                                <td><span class="ju-badge ju-badge-jassu">CSU</span></td>
+                                <td><div class="ju-actions">
+                                    <button class="ju-btn ju-btn-ghost ju-btn-sm ju-btn-icon" title="Edit"><i class="fas fa-pen"></i></button>
+                                    <button class="ju-btn ju-btn-ghost ju-btn-sm ju-btn-icon" title="Change Password"><i class="fas fa-key"></i></button>
+                                    <button class="ju-btn ju-btn-danger ju-btn-sm ju-btn-icon" title="Delete"><i class="fas fa-trash-alt"></i></button>
+                                </div></td>
+                            </tr>
+                            <tr>
+                                <td class="ju-name-cell">Carlos Reyes</td>
+                                <td class="ju-mono">creyes</td>
+                                <td class="ju-email">creyes@mcc.edu.ph</td>
+                                <td><span class="ju-badge ju-badge-jassu">CSU</span></td>
+                                <td><div class="ju-actions">
+                                    <button class="ju-btn ju-btn-ghost ju-btn-sm ju-btn-icon" title="Edit"><i class="fas fa-pen"></i></button>
+                                    <button class="ju-btn ju-btn-ghost ju-btn-sm ju-btn-icon" title="Change Password"><i class="fas fa-key"></i></button>
+                                    <button class="ju-btn ju-btn-danger ju-btn-sm ju-btn-icon" title="Delete"><i class="fas fa-trash-alt"></i></button>
+                                </div></td>
+                            </tr>
+                            <tr>
+                                <td class="ju-name-cell">Ana Lim</td>
+                                <td class="ju-mono">alim</td>
+                                <td class="ju-email">alim@mcc.edu.ph</td>
+                                <td><span class="ju-badge ju-badge-jassu">CSU</span></td>
+                                <td><div class="ju-actions">
+                                    <button class="ju-btn ju-btn-ghost ju-btn-sm ju-btn-icon" title="Edit"><i class="fas fa-pen"></i></button>
+                                    <button class="ju-btn ju-btn-ghost ju-btn-sm ju-btn-icon" title="Change Password"><i class="fas fa-key"></i></button>
+                                    <button class="ju-btn ju-btn-danger ju-btn-sm ju-btn-icon" title="Delete"><i class="fas fa-trash-alt"></i></button>
+                                </div></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="ju-pagination">
+                    <span>Showing 1–4 of 4 users</span>
+                    <div class="ju-page-btns">
+                        <div class="ju-page-btn"><i class="fas fa-chevron-left" style="font-size:10px"></i></div>
+                        <div class="ju-page-btn active">1</div>
+                        <div class="ju-page-btn"><i class="fas fa-chevron-right" style="font-size:10px"></i></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script src="../Script/script.js"></script>
+</body>
+</html>

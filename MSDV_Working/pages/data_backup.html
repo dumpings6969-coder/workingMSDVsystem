@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Import Data</title>
+    <link rel="stylesheet" href="../CSS/admin_dashboard.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <div class="adm_logo">
+        <img src="../images/mccLogo.png" alt="">
+        <div class="logotext">
+            <h2>Admin Panel</h2>
+            <p>MCC Student Violation System</p>
+        </div>
+    </div>
+    <div class="sidebar_content">
+        <ul>
+            <h3>Overview</h3>
+            <li><a href="admin_dashboard.html"><i class="fas fa-chart-line"></i><span>Dashboard</span></a></li>
+            <h3>Students</h3>
+            <li><a href="student_records.html"><i class="fas fa-user-graduate"></i><span>Student Records</span></a></li>
+            <li><a href="violation_history.html"><i class="fas fa-history"></i><span>Violation History</span></a></li>
+            <h3>Discipline</h3>
+            <li><a href="disciplinary_action.html"><i class="fas fa-gavel"></i><span>Disciplinary Actions</span></a></li>
+            <li><a href="risk_level.html"><i class="fas fa-exclamation-triangle"></i><span>Risk Level Indicator</span></a></li>
+            <h3>Backup</h3>
+            <li><a href="data_backup.html"class="active"><i class="fas fa-cloud-download-alt"></i><span>Data Backup</span></a></li>
+            
+            <h3>System</h3>
+            <li><a href="jassu_users.html"><i class="fas fa-user"></i><span>User Management</span></a></li>
+            <li><a href="../index.html"><i class="fas fa-sign-out-alt"></i><span>Log Out</span></a></li>
+        </ul>
+    </div>
+</div>
+
+<div class="main-content">
+    <nav class="navbar">
+        <h1>Export Data</h1>
+    </nav>
+
+    <div class="content">
+
+        <!-- 1. STUDENT RECORDS -->
+        <div class="db-export-card">
+            <div class="db-export-card-header">
+                <h2><i class="fas fa-user-graduate"></i> Student Records</h2>
+            </div>
+            <p class="db-export-card-desc">Complete list of enrolled students with course, year, section, department, and risk level.</p>
+            <div class="db-export-table-wrap">
+                <table class="db-export-table">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th><th>Full Name</th><th>Course</th><th>Year</th><th>Section</th><th>Department</th><th>Risk Level</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>223-09673</td><td><strong>Juan dela Cruz</strong></td><td>BSIT</td><td>3rd Year</td><td>A</td><td>School of Technology</td><td><span class="db-risk-low">Low</span></td></tr>
+                        <tr><td>223-10245</td><td><strong>Maria Santos</strong></td><td>BIT</td><td>2nd Year</td><td>B</td><td>School of Technology</td><td><span class="db-risk-medium">Medium</span></td></tr>
+                        <tr><td>223-08831</td><td><strong>Carlos Reyes</strong></td><td>BSEd</td><td>4th Year</td><td>C</td><td>School of Education</td><td><span class="db-risk-high">High</span></td></tr>
+                        <tr><td>223-11402</td><td><strong>Ana Gonzales</strong></td><td>BEEd</td><td>1st Year</td><td>A</td><td>School of Education</td><td><span class="db-risk-low">Low</span></td></tr>
+                        <tr><td>223-07758</td><td><strong>Mark Villanueva</strong></td><td>BSBA</td><td>3rd Year</td><td>B</td><td>School of Business</td><td><span class="db-risk-medium">Medium</span></td></tr>
+                        <tr><td>223-09014</td><td><strong>Liza Fernandez</strong></td><td>BSIT</td><td>4th Year</td><td>A</td><td>School of Technology</td><td><span class="db-risk-low">Low</span></td></tr>
+                        <tr><td>223-12387</td><td><strong>Rico Mendoza</strong></td><td>BSMA</td><td>1st Year</td><td>C</td><td>School of Business</td><td><span class="db-risk-high">High</span></td></tr>
+                        <tr><td>223-10561</td><td><strong>Claire Pascual</strong></td><td>BEEd</td><td>2nd Year</td><td>B</td><td>School of Education</td><td><span class="db-risk-medium">Medium</span></td></tr>
+                        <tr><td>223-08190</td><td><strong>Dennis Bautista</strong></td><td>BSBA</td><td>3rd Year</td><td>A</td><td>School of Business</td><td><span class="db-risk-low">Low</span></td></tr>
+                        <tr><td>223-11729</td><td><strong>Patricia Ramos</strong></td><td>BSEd</td><td>4th Year</td><td>C</td><td>School of Education</td><td><span class="db-risk-high">High</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="db-export-row-meta"><i class="fas fa-table"></i> 10 records · 7 columns</div>
+            <hr class="db-divider">
+            <div class="db-export-btn-row">
+                <div class="db-export-btn"><i class="fas fa-file-excel"></i> Export to Excel</div>
+            </div>
+        </div>
+
+        <!-- 2. VIOLATION HISTORY -->
+        <div class="db-export-card">
+            <div class="db-export-card-header">
+                <h2><i class="fas fa-history"></i> Violation History</h2>
+            </div>
+            <p class="db-export-card-desc">All recorded student violations including type, date, tally, and resolution status.</p>
+            <div class="db-export-table-wrap">
+                <table class="db-export-table">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th><th>Full Name</th><th>Type</th><th>Violation</th><th>Date</th><th>Tally</th><th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>223-09673</td><td><strong>Juan dela Cruz</strong></td><td><span class="db-type-minor">Minor</span></td><td>Failure to wear ID</td><td>2025-01-08</td><td>2/5</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-09673</td><td><strong>Juan dela Cruz</strong></td><td><span class="db-type-minor">Minor</span></td><td>Late to class</td><td>2025-02-19</td><td>2/5</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-10245</td><td><strong>Maria Santos</strong></td><td><span class="db-type-minor">Minor</span></td><td>Improper uniform</td><td>2025-01-10</td><td>3/5</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-10245</td><td><strong>Maria Santos</strong></td><td><span class="db-type-minor">Minor</span></td><td>Using phone during class</td><td>2025-02-03</td><td>3/5</td><td><span class="db-st-ongoing">Ongoing</span></td></tr>
+                        <tr><td>223-10245</td><td><strong>Maria Santos</strong></td><td><span class="db-type-minor">Minor</span></td><td>Noisy in hallway</td><td>2025-03-15</td><td>3/5</td><td><span class="db-st-pending">Pending</span></td></tr>
+                        <tr><td>223-10245</td><td><strong>Maria Santos</strong></td><td><span class="db-type-major">Major</span></td><td>Cheating / academic dishonesty</td><td>2025-04-02</td><td>1/3</td><td><span class="db-st-ongoing">Ongoing</span></td></tr>
+                        <tr><td>223-08831</td><td><strong>Carlos Reyes</strong></td><td><span class="db-type-major">Major</span></td><td>Fighting / physical altercation</td><td>2025-01-22</td><td>3/3 MAX</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-08831</td><td><strong>Carlos Reyes</strong></td><td><span class="db-type-major">Major</span></td><td>Threats or intimidation</td><td>2025-02-28</td><td>3/3 MAX</td><td><span class="db-st-ongoing">Ongoing</span></td></tr>
+                        <tr><td>223-08831</td><td><strong>Carlos Reyes</strong></td><td><span class="db-type-major">Major</span></td><td>Bullying</td><td>2025-04-10</td><td>3/3 MAX</td><td><span class="db-st-pending">Pending</span></td></tr>
+                        <tr><td>223-11402</td><td><strong>Ana Gonzales</strong></td><td><span class="db-type-minor">Minor</span></td><td>Littering</td><td>2025-03-04</td><td>1/5</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-07758</td><td><strong>Mark Villanueva</strong></td><td><span class="db-type-minor">Minor</span></td><td>Absence without excuse</td><td>2025-01-17</td><td>2/5</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-07758</td><td><strong>Mark Villanueva</strong></td><td><span class="db-type-minor">Minor</span></td><td>Disrespectful language</td><td>2025-02-25</td><td>2/5</td><td><span class="db-st-ongoing">Ongoing</span></td></tr>
+                        <tr><td>223-07758</td><td><strong>Mark Villanueva</strong></td><td><span class="db-type-major">Major</span></td><td>Vandalism of school property</td><td>2025-03-30</td><td>1/3</td><td><span class="db-st-pending">Pending</span></td></tr>
+                        <tr><td>223-09014</td><td><strong>Liza Fernandez</strong></td><td><span class="db-type-minor">Minor</span></td><td>Running in corridors</td><td>2025-02-11</td><td>1/5</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-12387</td><td><strong>Rico Mendoza</strong></td><td><span class="db-type-major">Major</span></td><td>Possession of prohibited items</td><td>2025-01-30</td><td>3/3 MAX</td><td><span class="db-st-ongoing">Ongoing</span></td></tr>
+                        <tr><td>223-12387</td><td><strong>Rico Mendoza</strong></td><td><span class="db-type-major">Major</span></td><td>Substance use or possession</td><td>2025-03-07</td><td>3/3 MAX</td><td><span class="db-st-pending">Pending</span></td></tr>
+                        <tr><td>223-12387</td><td><strong>Rico Mendoza</strong></td><td><span class="db-type-major">Major</span></td><td>Theft</td><td>2025-04-18</td><td>3/3 MAX</td><td><span class="db-st-pending">Pending</span></td></tr>
+                        <tr><td>223-10561</td><td><strong>Claire Pascual</strong></td><td><span class="db-type-minor">Minor</span></td><td>Vandalism (minor)</td><td>2025-02-06</td><td>2/5</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-10561</td><td><strong>Claire Pascual</strong></td><td><span class="db-type-minor">Minor</span></td><td>Late to class</td><td>2025-03-21</td><td>2/5</td><td><span class="db-st-ongoing">Ongoing</span></td></tr>
+                        <tr><td>223-10561</td><td><strong>Claire Pascual</strong></td><td><span class="db-type-major">Major</span></td><td>Sexual harassment</td><td>2025-04-14</td><td>1/3</td><td><span class="db-st-pending">Pending</span></td></tr>
+                        <tr><td>223-08190</td><td><strong>Dennis Bautista</strong></td><td><span class="db-type-minor">Minor</span></td><td>Failure to wear ID</td><td>2025-01-29</td><td>1/5</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-11729</td><td><strong>Patricia Ramos</strong></td><td><span class="db-type-major">Major</span></td><td>Threats or intimidation</td><td>2025-01-15</td><td>3/3 MAX</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-11729</td><td><strong>Patricia Ramos</strong></td><td><span class="db-type-major">Major</span></td><td>Bullying</td><td>2025-02-20</td><td>3/3 MAX</td><td><span class="db-st-ongoing">Ongoing</span></td></tr>
+                        <tr><td>223-11729</td><td><strong>Patricia Ramos</strong></td><td><span class="db-type-major">Major</span></td><td>Fighting / physical altercation</td><td>2025-04-05</td><td>3/3 MAX</td><td><span class="db-st-pending">Pending</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="db-export-row-meta"><i class="fas fa-table"></i> 24 records · 7 columns</div>
+            <hr class="db-divider">
+            <div class="db-export-btn-row">
+                <div class="db-export-btn"><i class="fas fa-file-excel"></i> Export to Excel</div>
+            </div>
+        </div>
+
+        <!-- 3. DISCIPLINARY ACTIONS -->
+        <div class="db-export-card">
+            <div class="db-export-card-header">
+                <h2><i class="fas fa-gavel"></i> Disciplinary Actions</h2>
+            </div>
+            <p class="db-export-card-desc">Actions imposed on students as a result of violations, including dates and current status.</p>
+            <div class="db-export-table-wrap">
+                <table class="db-export-table">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th><th>Full Name</th><th>Action</th><th>Start Date</th><th>End Date</th><th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>223-08831</td><td><strong>Carlos Reyes</strong></td><td>Suspension — 5 days</td><td>2025-01-27</td><td>2025-01-31</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-08831</td><td><strong>Carlos Reyes</strong></td><td>Written Warning &amp; Parent Meeting</td><td>2025-03-03</td><td>2025-03-03</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-08831</td><td><strong>Carlos Reyes</strong></td><td>Suspension — 10 days (pending expulsion review)</td><td>2025-04-14</td><td>2025-04-25</td><td><span class="db-st-active">Active</span></td></tr>
+                        <tr><td>223-12387</td><td><strong>Rico Mendoza</strong></td><td>Confiscation &amp; Written Warning</td><td>2025-02-03</td><td>2025-02-03</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-12387</td><td><strong>Rico Mendoza</strong></td><td>Suspension — 7 days</td><td>2025-03-10</td><td>2025-03-17</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-12387</td><td><strong>Rico Mendoza</strong></td><td>Suspension — 10 days &amp; Counseling</td><td>2025-04-21</td><td>2025-05-02</td><td><span class="db-st-pending">Pending</span></td></tr>
+                        <tr><td>223-11729</td><td><strong>Patricia Ramos</strong></td><td>Written Warning &amp; Counseling</td><td>2025-01-20</td><td>2025-01-20</td><td><span class="db-st-completed">Completed</span></td></tr>
+                        <tr><td>223-11729</td><td><strong>Patricia Ramos</strong></td><td>Suspension — 5 days</td><td>2025-02-24</td><td>2025-02-28</td><td><span class="db-st-active">Active</span></td></tr>
+                        <tr><td>223-11729</td><td><strong>Patricia Ramos</strong></td><td>Suspension — 10 days &amp; Parent Conference</td><td>2025-04-07</td><td>2025-04-17</td><td><span class="db-st-pending">Pending</span></td></tr>
+                        <tr><td>223-10245</td><td><strong>Maria Santos</strong></td><td>Academic Integrity Warning &amp; Zero on Exam</td><td>2025-04-05</td><td>2025-04-05</td><td><span class="db-st-active">Active</span></td></tr>
+                        <tr><td>223-07758</td><td><strong>Mark Villanueva</strong></td><td>Community Service — 8 hours &amp; Repair of Damages</td><td>2025-04-02</td><td>2025-04-09</td><td><span class="db-st-pending">Pending</span></td></tr>
+                        <tr><td>223-10561</td><td><strong>Claire Pascual</strong></td><td>Suspension — 3 days &amp; Mandatory Counseling</td><td>2025-04-16</td><td>2025-04-18</td><td><span class="db-st-pending">Pending</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="db-export-row-meta"><i class="fas fa-table"></i> 12 records · 6 columns</div>
+            <hr class="db-divider">
+            <div class="db-export-btn-row">
+                <div class="db-export-btn"><i class="fas fa-file-excel"></i> Export to Excel</div>
+            </div>
+        </div>
+
+        <!-- 4. RISK LEVEL INDICATOR -->
+        <div class="db-export-card">
+            <div class="db-export-card-header">
+                <h2><i class="fas fa-exclamation-triangle"></i> Risk Level Indicator</h2>
+            </div>
+            <p class="db-export-card-desc">Student risk assessment based on cumulative minor and major violation tallies.</p>
+            <div class="db-export-table-wrap">
+                <table class="db-export-table">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th><th>Full Name</th><th>Minor Tally</th><th>Major Tally</th><th>Risk Level</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>2024-0001</td><td><strong>Alcantara, Maria Joy T.</strong></td><td>0</td><td>0</td><td><span class="db-risk-low">LOW</span></td></tr>
+                        <tr><td>2024-0042</td><td><strong>Bautista, Carlo Miguel R.</strong></td><td>2</td><td>0</td><td><span class="db-risk-low">LOW</span></td></tr>
+                        <tr><td>2023-0118</td><td><strong>Cruz, Angelica F.</strong></td><td>3</td><td>1</td><td><span class="db-risk-high">HIGH</span></td></tr>
+                        <tr><td>2023-0205</td><td><strong>Dela Rosa, John Paul V.</strong></td><td>5</td><td>2</td><td><span class="db-risk-critical">CRITICAL</span></td></tr>
+                        <tr><td>2022-0310</td><td><strong>Fernandez, Kristine Mae A.</strong></td><td>1</td><td>0</td><td><span class="db-risk-low">LOW</span></td></tr>
+                        <tr><td>2022-0447</td><td><strong>Garcia, Renz Oliver B.</strong></td><td>4</td><td>3</td><td><span class="db-risk-critical">CRITICAL</span></td></tr>
+                        <tr><td>2021-0503</td><td><strong>Herrera, Sofia Isabelle L.</strong></td><td>2</td><td>1</td><td><span class="db-risk-medium">MEDIUM</span></td></tr>
+                        <tr><td>2024-0089</td><td><strong>Ilagan, Luis Rafael C.</strong></td><td>0</td><td>0</td><td><span class="db-risk-low">LOW</span></td></tr>
+                        <tr><td>2023-0612</td><td><strong>Jimenez, Patricia Ann D.</strong></td><td>6</td><td>4</td><td><span class="db-risk-critical">CRITICAL</span></td></tr>
+                        <tr><td>2022-0731</td><td><strong>Lim, Kenneth Bryan O.</strong></td><td>3</td><td>0</td><td><span class="db-risk-medium">MEDIUM</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="db-export-row-meta"><i class="fas fa-table"></i> 10 records · 5 columns</div>
+            <hr class="db-divider">
+            <div class="db-export-btn-row">
+                <div class="db-export-btn"><i class="fas fa-file-excel"></i> Export to Excel</div>
+            </div>
+        </div>
+
+        <!-- 5. DOWNLOAD EXPORT HISTORY -->
+        <div class="db-export-card">
+            <div class="db-export-card-header">
+                <h2><i class="fas fa-clock-rotate-left"></i> Download Export History</h2>
+            </div>
+            <p class="db-export-card-desc">A log of all previously exported data files. Re-download any past export record.</p>
+            <div class="db-export-table-wrap">
+                <table class="db-export-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>File Name</th>
+                            <th>Data Source</th>
+                            <th>Format</th>
+                            <th>Records</th>
+                            <th>Exported By</th>
+                            <th>Date &amp; Time</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><strong>student_records_2025-04-22.xlsx</strong></td>
+                            <td>Student Records</td>
+                            <td><span class="db-fmt-excel">Excel</span></td>
+                            <td>10</td>
+                            <td>Admin</td>
+                            <td>2025-04-22 09:14 AM</td>
+                            <td><span class="db-dl-icon"><i class="fas fa-download"></i></span></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><strong>violation_history_2025-04-22.xlsx</strong></td>
+                            <td>Violation History</td>
+                            <td><span class="db-fmt-excel">Excel</span></td>
+                            <td>24</td>
+                            <td>Admin</td>
+                            <td>2025-04-22 09:16 AM</td>
+                            <td><span class="db-dl-icon"><i class="fas fa-download"></i></span></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><strong>disciplinary_actions_2025-04-22.xlsx</strong></td>
+                            <td>Disciplinary Actions</td>
+                            <td><span class="db-fmt-excel">Excel</span></td>
+                            <td>12</td>
+                            <td>Admin</td>
+                            <td>2025-04-22 09:18 AM</td>
+                            <td><span class="db-dl-icon"><i class="fas fa-download"></i></span></td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><strong>risk_level_indicator_2025-04-15.xlsx</strong></td>
+                            <td>Risk Level Indicator</td>
+                            <td><span class="db-fmt-excel">Excel</span></td>
+                            <td>10</td>
+                            <td>Admin</td>
+                            <td>2025-04-15 02:45 PM</td>
+                            <td><span class="db-dl-icon"><i class="fas fa-download"></i></span></td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td><strong>student_records_2025-04-10.xlsx</strong></td>
+                            <td>Student Records</td>
+                            <td><span class="db-fmt-excel">Excel</span></td>
+                            <td>10</td>
+                            <td>Admin</td>
+                            <td>2025-04-10 11:02 AM</td>
+                            <td><span class="db-dl-icon"><i class="fas fa-download"></i></span></td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td><strong>violation_history_2025-03-31.xlsx</strong></td>
+                            <td>Violation History</td>
+                            <td><span class="db-fmt-excel">Excel</span></td>
+                            <td>18</td>
+                            <td>Admin</td>
+                            <td>2025-03-31 03:30 PM</td>
+                            <td><span class="db-dl-icon"><i class="fas fa-download"></i></span></td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td><strong>disciplinary_actions_2025-03-20.xlsx</strong></td>
+                            <td>Disciplinary Actions</td>
+                            <td><span class="db-fmt-excel">Excel</span></td>
+                            <td>9</td>
+                            <td>Admin</td>
+                            <td>2025-03-20 10:55 AM</td>
+                            <td><span class="db-dl-icon"><i class="fas fa-download"></i></span></td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td><strong>risk_level_indicator_2025-03-10.xlsx</strong></td>
+                            <td>Risk Level Indicator</td>
+                            <td><span class="db-fmt-excel">Excel</span></td>
+                            <td>10</td>
+                            <td>Admin</td>
+                            <td>2025-03-10 08:30 AM</td>
+                            <td><span class="db-dl-icon"><i class="fas fa-download"></i></span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="db-export-row-meta"><i class="fas fa-table"></i> 8 records · 8 columns</div>
+            <hr class="db-divider">
+            <div class="db-export-btn-row" style="gap: 10px;">
+                <div class="db-btn-ghost"><i class="fas fa-trash-alt"></i> Clear History</div>
+                
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Import Data</title>
+
+    <link rel="stylesheet" href="../CSS/admin_dashboard.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <div class="adm_logo">
+        <img src="../images/mccLogo.png" alt="">
+        <div class="logotext">
+            <h2>Admin Panel</h2>
+            <p>MCC Student Violation System</p>
+        </div>
+    </div>
+    <div class="sidebar_content">
+        <ul>
+            <h3>Overview</h3>
+            <li><a href="admin_dashboard.html"><i class="fas fa-chart-line"></i><span>Dashboard</span></a></li>
+            <h3>Students</h3>
+            <li><a href="student_records.html"><i class="fas fa-user-graduate"></i><span>Student Records</span></a></li>
+            <li><a href="violation_history.html"><i class="fas fa-history"></i><span>Violation History</span></a></li>
+            <h3>Discipline</h3>
+            <li><a href="disciplinary_action.html"><i class="fas fa-gavel"></i><span>Disciplinary Actions</span></a></li>
+            <li><a href="risk_level.html"><i class="fas fa-exclamation-triangle"></i><span>Risk Level Indicator</span></a></li>
+            <h3>Backup & Reports</h3>
+            <li><a href="data_backup.html"><i class="fas fa-cloud-download-alt"></i><span>Data Backup</span></a></li>
+            <li><a href="import_data.html" class="active"><i class="fas fa-file-import"></i><span>Import Data</span></a></li>
+            <h3>System</h3>
+            <li><a href="jassu_users.html"><i class="fas fa-user"></i><span>Jassu User</span></a></li>
+            <li><a href="../index.html"><i class="fas fa-sign-out-alt"></i><span>Log Out</span></a></li>
+        </ul>
+    </div>
+</div>
+
+<div class="main-content">
+
+    <nav class="navbar">
+        <h1>Import Data</h1>
+    </nav>
+
+    <div class="content">
+
+        <div class="imp-import-container">
+
+            <div class="imp-import-card">
+
+                <h2>
+                    <i class="fas fa-file-excel"></i>
+                    Import Excel Data
+                </h2>
+
+                <p>Static UI only — no file preview, no JS, no backend.</
+                <!-- DROP ZONE (NO INPUT) -->
+                <div class="imp-drop-zone">
+
+                    <i class="fas fa-cloud-upload-alt"></i>
+
+                    <h3>Upload Excel File</h3>
+
+                    <p>UI demonstration only</p>
+
+                    <span class="imp-browse-btn">Choose File</span>
+
+                </div>
+
+                <!-- STATIC FILE INFO -->
+                <div class="imp-file-info">
+
+                    <div class="imp-file-details">
+
+                        <i class="fas fa-file-excel"></i>
+
+                        <div>
+                            <div class="imp-file-name">sample_data.xlsx</div>
+                            <div class="imp-file-size">— KB</div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- STATIC PREVIEW (NO DYNAMIC DATA) -->
+                <div class="imp-preview-section">
+
+                    <h3>
+                        <i class="fas fa-table"></i>
+                        Preview (Static Sample)
+                    </h3>
+
+                    <div class="imp-table-wrapper">
+
+                        <table class="imp-table">
+
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Name</th>
+                                    <th>Course</th>
+                                    <th>Year</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>----</td>
+                                    <td>----</td>
+                                    <td>----</td>
+                                    <td>----</td>
+                                </tr>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+                <!-- BUTTONS (NO FUNCTION) -->
+                <div class="imp-action-buttons">
+
+                    <button class="imp-btn imp-btn-primary">
+                        Import Data
+                    </button>
+
+                    <button class="imp-btn imp-btn-outline">
+                        Reset
+                    </button>
+
+                </div>
+
+                <!-- ALERT -->
+                <div class="imp-alert">
+                    <i class="fas fa-info-circle"></i>
+                    Static UI only — no import functionality.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
